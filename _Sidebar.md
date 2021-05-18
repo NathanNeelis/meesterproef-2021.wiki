@@ -1,6 +1,6 @@
 ### Design rationale  
-[:briefcase: Debriefing](https://github.com/NathanNeelis/meesterproef-2021/wiki/Debriefing)  
-[:exclamation: Probleem definitie]()  
+[:briefcase: debriefing](https://github.com/NathanNeelis/meesterproef-2021/wiki/Debriefing)  
+[:exclamation: probleem definitie]()  
   
 
 ***
