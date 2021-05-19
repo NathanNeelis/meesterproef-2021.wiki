@@ -13,7 +13,7 @@ De hiervoor genoemde soorten revalidatie zijn medisch specialistische revalidati
 ## Doelgroep
 In onze briefing kregen we al te horen dat onze doelgroep revaliderende mensen zijn met een gemiddelde leeftijd van ongeveer 70 jaar. Omdat Hipper nu niet meer alleen wordt ingezet bij het revalideren na een heup fractuur gaat deze gemiddelde leeftijd langzaam omlaag. Hipper kan bijvoorbeeld ook na een langdurige COVID-19 infectie worden ingezet om te revalideren, en deze leeftijden liggen soms lager dan de 70 jaar.  
   
-Deze doelgroep onderzoek ik verder op de pagina [doelgroep]() **link nog toevoegen**  
+Deze doelgroep onderzoek ik verder op de pagina [doelgroep](https://github.com/NathanNeelis/meesterproef-2021/wiki/doelgroep)  
   
 ## De gebruiker motiveren om te (blijven) bewegen
 In het eerste jaar van deze studie heb ik het vak Maatschappij en Interactie gevolgd. Dit vak ging over hoe je gebruikers kan verleiden tot actie. Ook ging dit vak in op de ethiek van deze principes en dat ze vaak voor worden ingezet ten goede van het bedrijf en niet voor de gebruiker. Maar er zit ook een andere kant in deze technieken, zo heb ik toen een project gedaan over hoe de app Runkeeper de gebruikers konden stimuleren en motiveren om vaker en langer te blijven hardlopen.   
@@ -44,6 +44,7 @@ Een geluksambassadeur is iemand die op je afstapt als je een “pijnpunt” bere
   
 ## Bronnen
 * https://www.revalidatie.nl/revalideren/wat-is-revalidatie   
+* https://www.onlinedepartment.nl/ontwerpen-voor-senioren-6-zaken-om-rekening-mee-te-houden/  
 * Alter, A. (2017). Superverslavend: waarom smartphones, apps en social media zo verslavend zijn (en wat
 je eraan kunt doen). Amsterdam, Nederland: Maven Publishing.    
 * Kaptein, M. (2012). Digitale verleiding (5e ed.). Amsterdam, Nederland: Business Contact.  
