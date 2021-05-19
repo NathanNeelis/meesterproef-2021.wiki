@@ -16,7 +16,7 @@ Hipper helpt gebruikers met hun revalidatie proces. Het is een device die op bas
 [:mag: onderzoek](https://github.com/NathanNeelis/meesterproef-2021/wiki/onderzoek)  
 [:globe_with_meridians: data overzicht](https://github.com/NathanNeelis/meesterproef-2021/wiki/data-overzicht)  
 [:older_woman: doelgroep](https://github.com/NathanNeelis/meesterproef-2021/wiki/doelgroep)   
-[:raising_hand: job stories]()  
+[:raising_hand: job stories](https://github.com/NathanNeelis/meesterproef-2021/wiki/job-stories)  
 [:wrench: concepten]()  
 [:pencil2: schetsen]()    
 [..]()  
