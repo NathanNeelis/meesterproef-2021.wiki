@@ -5,7 +5,7 @@ Door dit in kaart te brengen kan ik er bijvoorbeeld achterkomen wat het hoofddoe
 Daarbij speelt context een grote rol, door de context te schetsen kan ik ideeën krijgen om bepaalde features of technieken toe te voegen.  
 Hieronder een aantal job stories. Deze kunnen in de komende tijd aangevuld worden.  
 
-## Job stories
+
 ### Het bekijken van de dagelijkse score
 **Wanneer ik** naar bed ga omdat ik moe ben van de lange dag  
 **Dan wil ik** zien of mijn PAM score hoger of lager is dan gister  
