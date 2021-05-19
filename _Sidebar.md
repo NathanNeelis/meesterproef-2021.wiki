@@ -7,9 +7,9 @@
 
   
 ### Product biografie
-[:mag: onderzoek]()  
+[:mag: onderzoek](https://github.com/NathanNeelis/meesterproef-2021/wiki/onderzoek)  
 [:globe_with_meridians: data overzicht]()  
-[:older_woman: doelgroep]()  
+[:older_woman: doelgroep](https://github.com/NathanNeelis/meesterproef-2021/wiki/doelgroep)  
 [:raising_hand: job stories]()  
 [:wrench: concepten]()  
 [:pencil2: schetsen]()    
