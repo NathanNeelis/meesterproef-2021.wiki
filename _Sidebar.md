@@ -15,3 +15,9 @@
 [:wrench: concepten]()  
 [:pencil2: schetsen]()    
 [:runner: userflows]()  
+
+
+***
+
+### Overige materialen
+[:paperclip: slides week 1](https://docs.google.com/presentation/d/1Tp7IdWZYXcghnUMXyPnO_gRcOFTw7nDezBOZOnReCCY/edit?usp=sharing)  
