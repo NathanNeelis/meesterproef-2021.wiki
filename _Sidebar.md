@@ -12,9 +12,11 @@
 [:older_woman: doelgroep](https://github.com/NathanNeelis/meesterproef-2021/wiki/doelgroep)  
 [:raising_hand: job stories](https://github.com/NathanNeelis/meesterproef-2021/wiki/job-stories)  
 [:bookmark_tabs: benchmark](https://github.com/NathanNeelis/meesterproef-2021/wiki/benchmark)  
-[:wrench: concepten]()  
+[:wrench: concept 1]()  
 [:pencil2: schetsen]()    
 [:runner: userflows]()  
+[:runner: feedback](https://github.com/NathanNeelis/meesterproef-2021/wiki/Feedback-sessies)  
+[:runner: iteraties]()  
 
 
 ***
