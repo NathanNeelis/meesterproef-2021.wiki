@@ -14,9 +14,9 @@
 [:bookmark_tabs: benchmark](https://github.com/NathanNeelis/meesterproef-2021/wiki/benchmark)  
 [:wrench: concept 1]()  
 [:pencil2: schetsen]()    
-[:runner: userflows]()  
-[:runner: feedback](https://github.com/NathanNeelis/meesterproef-2021/wiki/Feedback-sessies)  
-[:runner: iteraties]()  
+[:runner: userflows]() Wel of niet?   
+[:raising_hand: feedback](https://github.com/NathanNeelis/meesterproef-2021/wiki/Feedback-sessies)  
+[:construction_worker: iteraties]() To Do  
 
 
 ***
