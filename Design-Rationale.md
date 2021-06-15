@@ -178,22 +178,37 @@ SESSION_SECRET=’uniek wachtwoord als session secret’
 ```
  
 ### Actor diagram
-In de actor diagram hieronder is te zien welke routes gebruik maken van welke actoren. Dit geeft een indruk hoe mijn code is opgebouwd.  
+In de actor diagram hieronder is te zien welke routes gebruik maken van welke actoren. Dit geeft een indruk hoe mijn code is opgebouwd. 
+<details>
+<summary>Actor diagram</summary>
+ 
 ![ActorDiagram](https://user-images.githubusercontent.com/55492381/122047144-13978e80-cde0-11eb-898b-2d1793e2f6b4.jpg)  
+</details>
 
 ### Interaction diagram
 Hieronder is een interaction diagram te zien. Hieruit is de interactie tussen features, pagina’s en de database op te maken.  
+<details>
+<summary>Interaction diagram</summary>
+
 ![interaction-diagram](https://user-images.githubusercontent.com/55492381/122047160-172b1580-cde0-11eb-86d0-6353dbc7cc95.jpg)  
+</details>
 
 ### Dataflow diagram
-In de dataflow zie je hoe de data is opgebouwd en wanneer deze in de database gezet wordt of juist gelezen wordt.  
+In de dataflow zie je hoe de data is opgebouwd en wanneer deze in de database gezet wordt of juist gelezen wordt. 
+<details>
+<summary>Dataflow diagra,</summary>
+ 
 ![dataflow](https://user-images.githubusercontent.com/55492381/122047150-14c8bb80-cde0-11eb-9406-d2fdc52d0d89.jpg)  
+</details>
 
 ## :mortar_board: Conclusie
 De hipper 2.0 applicatie is een oplossing voor de vraagstukken van het Lectoraat Digital Life. De applicatie geeft op een alternatieve manier de data weer en motiveert de revalidant om te gaan bewegen. De applicatie is alleen nog niet helemaal afgerond, en met wat puntjes op de i zou het snel al een eerste testfase in kunnen gaan om te zien of de applicatie aan de eisen voldoet.
 
 ## :hourglass: De volgende stap
 De volgende stap is om nog wat kleine dingen aan te passen en dan zo snel mogelijk testfase in te gaan met echte gebruikers. Hierdoor onderzoek je of de applicatie net zo goed werkt als ik had bedacht. Maar voor de testfase zal het volgende nog afgerond moeten worden:
+
+<details>
+<summary>To do lijst</summary>
 
 ### Dag- en weekdoel
 * [ ] Buiten het percentage, ook de PAM score inzichtelijk maken door bijvoorbeeld op de visualisatie te klikken.
@@ -231,3 +246,4 @@ De volgende stap is om nog wat kleine dingen aan te passen en dan zo snel mogeli
 ### Doelen overzichtspagina
 * [ ] Deze moet nog in zijn geheel gemaakt worden.
 
+</details>
