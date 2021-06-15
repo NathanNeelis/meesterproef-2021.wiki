@@ -26,7 +26,8 @@
 > [Interaction diagram]()  
 > [Dataflow diagram]() 
    
-[Next steps]()  
+[Conlusie]()  
+[De volgende stap]()  
 
 
 
