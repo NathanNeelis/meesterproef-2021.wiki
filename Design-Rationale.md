@@ -191,6 +191,7 @@ Hieronder is een interaction diagram te zien. Hieruit is de interactie tussen fe
 <details>
 <summary>Interaction diagram</summary>
 
+[interaction-diagram vergroot](https://user-images.githubusercontent.com/55492381/122047160-172b1580-cde0-11eb-86d0-6353dbc7cc95.jpg) 
 ![interaction-diagram](https://user-images.githubusercontent.com/55492381/122047160-172b1580-cde0-11eb-86d0-6353dbc7cc95.jpg)  
 </details>
 
@@ -199,6 +200,7 @@ In de dataflow zie je hoe de data is opgebouwd en wanneer deze in de database ge
 <details>
 <summary>Dataflow diagra,</summary>
  
+[dataflow vergroot](https://user-images.githubusercontent.com/55492381/122047150-14c8bb80-cde0-11eb-9406-d2fdc52d0d89.jpg) 
 ![dataflow](https://user-images.githubusercontent.com/55492381/122047150-14c8bb80-cde0-11eb-9406-d2fdc52d0d89.jpg)  
 </details>
 
