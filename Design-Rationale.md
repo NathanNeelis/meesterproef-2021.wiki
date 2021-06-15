@@ -132,8 +132,8 @@ Hipper 2.0 is een applicatie die te installeren is op de meeste devices. In deze
 
  
 ### Inloggen & registreren
-Om de gegevens van de gebruiker niet openbaar beschikbaar te maken, moet de gebruiker inloggen. Indien hij nog geen account heeft kan hij registreren. 
-
+Om de gegevens van de gebruiker niet openbaar beschikbaar te maken, moet de gebruiker inloggen. Indien hij nog geen account heeft kan hij registreren.   
+<
 ### Dag- en weekdoelen
 Door te bewegen met het PAM apparaatje gaat je score van je dag- en weekdoel omhoog. Je kan hiervoor activiteiten doen die je zijn aangeraden door je therapeut. Het 100% doel is momenteel een gemiddelde van alle dagelijkse scores + 1. Van plan een lange activiteit te doen? Wees niet bang, je kan een hogere score dan 100% halen.
 
