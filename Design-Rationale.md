@@ -133,31 +133,38 @@ Hipper 2.0 is een applicatie die te installeren is op de meeste devices. In deze
  
 ### Inloggen & registreren
 Om de gegevens van de gebruiker niet openbaar beschikbaar te maken, moet de gebruiker inloggen. Indien hij nog geen account heeft kan hij registreren.   
-<img width="600" alt="Hipper_inloggen" src="https://user-images.githubusercontent.com/55492381/122055392-dedc0500-cde8-11eb-9364-fc1693911733.gif">
+  
+<img width="500" alt="Hipper_inloggen" src="https://user-images.githubusercontent.com/55492381/122055392-dedc0500-cde8-11eb-9364-fc1693911733.gif">
 
 ### Dag- en weekdoelen
 Door te bewegen met het PAM apparaatje gaat je score van je dag- en weekdoel omhoog. Je kan hiervoor activiteiten doen die je zijn aangeraden door je therapeut. Het 100% doel is momenteel een gemiddelde van alle dagelijkse scores + 1. Van plan een lange activiteit te doen? Wees niet bang, je kan een hogere score dan 100% halen.  
-<img width="600" alt="doelen" src="https://user-images.githubusercontent.com/55492381/122055387-de436e80-cde8-11eb-9d5a-3376f8bacac1.gif">  
+  
+<img width="500" alt="doelen" src="https://user-images.githubusercontent.com/55492381/122055387-de436e80-cde8-11eb-9d5a-3376f8bacac1.gif">  
 
 ### Activiteit starten
-Ga je een activiteit doen? Start een activiteit in de vernieuwde Hipper app. Hierdoor ga je bewust op pad en registreer je uit welke activiteiten je beweging heeft bestaan. Dit is handig als je weer bij je therapeut bent, zo kan je aantonen wat je die week (bewust) gedaan hebt aan activiteiten. Daarbij zie je de behaalde score van je activiteit. 
-<img width="600" alt="activiteit starten" src="https://user-images.githubusercontent.com/55492381/122055381-db487e00-cde8-11eb-9b60-7f8d74e7a9b0.gif"> 
+Ga je een activiteit doen? Start een activiteit in de vernieuwde Hipper app. Hierdoor ga je bewust op pad en registreer je uit welke activiteiten je beweging heeft bestaan. Dit is handig als je weer bij je therapeut bent, zo kan je aantonen wat je die week (bewust) gedaan hebt aan activiteiten. Daarbij zie je de behaalde score van je activiteit.  
+  
+<img width="500" alt="activiteit starten" src="https://user-images.githubusercontent.com/55492381/122055381-db487e00-cde8-11eb-9b60-7f8d74e7a9b0.gif"> 
 
 ### Activiteiten plannen
-Samen met je therapeut kan je een planning maken over welke activiteiten je op welke dag gaat doen. Hierdoor heb je een stok achter de deur om te gaan bewegen en vergeet je niet wat je vandaag zou gaan doen.  
-<img width="600" alt="activiteiten plannen" src="https://user-images.githubusercontent.com/55492381/122055409-e4394f80-cde8-11eb-838b-a74e97bfab46.gif"> 
+Samen met je therapeut kan je een planning maken over welke activiteiten je op welke dag gaat doen. Hierdoor heb je een stok achter de deur om te gaan bewegen en vergeet je niet wat je vandaag zou gaan doen.   
+  
+<img width="500" alt="activiteiten plannen" src="https://user-images.githubusercontent.com/55492381/122055409-e4394f80-cde8-11eb-838b-a74e97bfab46.gif"> 
 
 ### Doel instellen
-Is je dag- en weekdoel niet haalbaar? Of haal je het doel te makkelijk? Pas samen met je therapeut een realistisch doel in die je helpt met je revalidatieproces. 
-<img width="572" alt="doel instellen" src="https://user-images.githubusercontent.com/55492381/122056312-c28c9800-cde9-11eb-889f-96a50ba4689d.png">
+Is je dag- en weekdoel niet haalbaar? Of haal je het doel te makkelijk? Pas samen met je therapeut een realistisch doel in die je helpt met je revalidatieproces.  
+  
+<img width="500" alt="doel instellen" src="https://user-images.githubusercontent.com/55492381/122056312-c28c9800-cde9-11eb-889f-96a50ba4689d.png">
 
 ### Contact opnemen
-Heb je een probleem met de applicatie, je account of je PAM apparaatje? Dan kan je nu ook makkelijk contact opnemen met het Hipper team. 
-<img width="600" alt="contact opnemen" src="https://user-images.githubusercontent.com/55492381/122055386-ddaad800-cde8-11eb-91c0-293454d71dcd.gif">  
+Heb je een probleem met de applicatie, je account of je PAM apparaatje? Dan kan je nu ook makkelijk contact opnemen met het Hipper team.  
+  
+<img width="500" alt="contact opnemen" src="https://user-images.githubusercontent.com/55492381/122055386-ddaad800-cde8-11eb-91c0-293454d71dcd.gif">  
 
 ### Installeren & Offline
-Op sommige devices kan je de app ook installeren. Makkelijk, want dan hoef je niet elke keer je browser te openen en het dashboard te zoeken. Daarbij komt ook dat je het dashboard offline kan gebruiken. Stel je voor dat je naar de therapeut gaat voor je wekelijkse bezoek, hoe makkelijk is het dan om even je tablet mee te nemen om je progressie te laten zien. Dit kan ook zonder internet, alleen de nieuwste data is dan nog niet verwerkt in het dashboard.
-<img width="600" alt="installeren" src="https://user-images.githubusercontent.com/55492381/122055394-df749b80-cde8-11eb-9601-38fde7af08b0.gif">   
+Op sommige devices kan je de app ook installeren. Makkelijk, want dan hoef je niet elke keer je browser te openen en het dashboard te zoeken. Daarbij komt ook dat je het dashboard offline kan gebruiken. Stel je voor dat je naar de therapeut gaat voor je wekelijkse bezoek, hoe makkelijk is het dan om even je tablet mee te nemen om je progressie te laten zien. Dit kan ook zonder internet, alleen de nieuwste data is dan nog niet verwerkt in het dashboard.  
+  
+<img width="500" alt="installeren" src="https://user-images.githubusercontent.com/55492381/122055394-df749b80-cde8-11eb-9601-38fde7af08b0.gif">   
 
 
 ## :floppy_disk: Uitleg code	
