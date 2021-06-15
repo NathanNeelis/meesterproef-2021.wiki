@@ -176,7 +176,6 @@ DB_PORT=’port van database’
 DB_NAME=’database naam’
 SESSION_SECRET=’uniek wachtwoord als session secret’
 ```
- 
 ### Actor diagram
 In de actor diagram hieronder is te zien welke routes gebruik maken van welke actoren. Dit geeft een indruk hoe mijn code is opgebouwd. 
 <details>
