@@ -1,33 +1,33 @@
 # Design Rationale Meesterproef – Project Hipper
 
 ## Inhoudsopgave
-[Debriefing]()  
-[Design Challenge]()  
-[Doelgroep]()  
-[Motiveren tot bewegen]()  
-[Job stories]()  
-[Concept]()  
-> [Inloggen & registreren]()  
-> [Dag- en weekdoelen]()  
-> [Activiteit starten]()  
-> [Activiteiten plannen]()  
-> [Doel instellen]()  
-> [Contact opnemen]()  
-> [Installeren & offline]()  
+[Debriefing](https://github.com/NathanNeelis/meesterproef-2021/wiki/Design-Rationale#debriefing)  
+[Design Challenge](https://github.com/NathanNeelis/meesterproef-2021/wiki/Design-Rationale#design-challenge)  
+[Doelgroep](https://github.com/NathanNeelis/meesterproef-2021/wiki/Design-Rationale#older_woman-wie-is-de-revalidant)  
+[Motiveren tot bewegen](https://github.com/NathanNeelis/meesterproef-2021/wiki/Design-Rationale#runner-motiveren-tot-bewegen)  
+[Job stories](https://github.com/NathanNeelis/meesterproef-2021/wiki/Design-Rationale#raising_hand-job-stories)  
+[Concept](https://github.com/NathanNeelis/meesterproef-2021/wiki/Design-Rationale#thought_balloon-concept)  
+> [Inloggen & registreren](https://github.com/NathanNeelis/meesterproef-2021/wiki/Design-Rationale#inloggen--registreren)  
+> [Dag- en weekdoelen](https://github.com/NathanNeelis/meesterproef-2021/wiki/Design-Rationale#dag--en-weekdoelen)  
+> [Activiteit starten](https://github.com/NathanNeelis/meesterproef-2021/wiki/Design-Rationale#activiteit-starten)  
+> [Activiteiten plannen](https://github.com/NathanNeelis/meesterproef-2021/wiki/Design-Rationale#activiteiten-plannen)  
+> [Doel instellen](https://github.com/NathanNeelis/meesterproef-2021/wiki/Design-Rationale#doel-instellen)  
+> [Contact opnemen](https://github.com/NathanNeelis/meesterproef-2021/wiki/Design-Rationale#contact-opnemen)  
+> [Installeren & offline](https://github.com/NathanNeelis/meesterproef-2021/wiki/Design-Rationale#installeren--offline)  
   
-[Code technisch]()  
-> [Progressive web app]()  
-> [Node applicatie]()  
-> [EJS templating]()  
-> [MongoDB database]()  
-> [Sessions]()  
-> [dotEnv variable]()  
-> [Actor diagram]()  
-> [Interaction diagram]()  
-> [Dataflow diagram]() 
+[Code technisch](https://github.com/NathanNeelis/meesterproef-2021/wiki/Design-Rationale#floppy_disk-uitleg-code)  
+> [Progressive web app](https://github.com/NathanNeelis/meesterproef-2021/wiki/Design-Rationale#progressive-web-app)  
+> [Node applicatie](https://github.com/NathanNeelis/meesterproef-2021/wiki/Design-Rationale#node-applicatie)  
+> [EJS templating](https://github.com/NathanNeelis/meesterproef-2021/wiki/Design-Rationale#ejs-templating)  
+> [MongoDB database](https://github.com/NathanNeelis/meesterproef-2021/wiki/Design-Rationale#mongodb-database)  
+> [Sessions](https://github.com/NathanNeelis/meesterproef-2021/wiki/Design-Rationale#sessions)  
+> [dotEnv variable](https://github.com/NathanNeelis/meesterproef-2021/wiki/Design-Rationale#dotenv-variable)  
+> [Actor diagram](https://github.com/NathanNeelis/meesterproef-2021/wiki/Design-Rationale#actor-diagram)  
+> [Interaction diagram](https://github.com/NathanNeelis/meesterproef-2021/wiki/Design-Rationale#interaction-diagram)  
+> [Dataflow diagram](https://github.com/NathanNeelis/meesterproef-2021/wiki/Design-Rationale#dataflow-diagram) 
    
-[Conlusie]()  
-[De volgende stap]()  
+[Conlusie](https://github.com/NathanNeelis/meesterproef-2021/wiki/Design-Rationale#mortar_board-conclusie)  
+[De volgende stap](https://github.com/NathanNeelis/meesterproef-2021/wiki/Design-Rationale#hourglass-de-volgende-stap)  
 
 
 
@@ -79,7 +79,7 @@ Een nieuw prototype met de verwerkte iteraties van voorgaande week. Het doel is 
 Het prototype is afgerond, getest, gedocumenteerd en kan gepresenteerd worden. 
 </details>
 
-## Design Challenge 
+## :exclamation: Design Challenge 
 Hipper biedt ondersteuning aan revaliderende door hun beweging te meten en deze data te visualiseren in een dashboard. Onderzoek van Hipper toont aan dat revalidanten moeite hebben met het interpreteren van de informatie. Ik ga voor Hipper een nieuw dashboard ontwerpen die informatie op een duidelijke en toegankelijke manier aan de revalidant toont. Daarbij is er behoefte om de revalidant te motiveren (meer) te gaan bewegen. Als toevoeging op het dashboard kom ik met een oplossing om de revalidanten te motiveren om te gaan bewegen. 
 
 
