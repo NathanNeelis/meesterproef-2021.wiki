@@ -198,7 +198,7 @@ Hieronder is een interaction diagram te zien. Hieruit is de interactie tussen fe
 ### Dataflow diagram
 In de dataflow zie je hoe de data is opgebouwd en wanneer deze in de database gezet wordt of juist gelezen wordt. 
 <details>
-<summary>Dataflow diagra,</summary>
+<summary>Dataflow diagram</summary>
  
 [dataflow vergroot](https://user-images.githubusercontent.com/55492381/122047150-14c8bb80-cde0-11eb-9406-d2fdc52d0d89.jpg) 
 ![dataflow](https://user-images.githubusercontent.com/55492381/122047150-14c8bb80-cde0-11eb-9406-d2fdc52d0d89.jpg)  
