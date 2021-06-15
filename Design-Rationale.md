@@ -82,117 +82,111 @@ Het prototype is afgerond, getest, gedocumenteerd en kan gepresenteerd worden.
 Hipper biedt ondersteuning aan revaliderende door hun beweging te meten en deze data te visualiseren in een dashboard. Onderzoek van Hipper toont aan dat revalidanten moeite hebben met het interpreteren van de informatie. Ik ga voor Hipper een nieuw dashboard ontwerpen die informatie op een duidelijke en toegankelijke manier aan de revalidant toont. Daarbij is er behoefte om de revalidant te motiveren (meer) te gaan bewegen. Als toevoeging op het dashboard kom ik met een oplossing om de revalidanten te motiveren om te gaan bewegen. 
 
 
-Wie is ‘de revalidant’?
-In de briefing kreeg ik te horen dat onze doelgroep revaliderende mensen zijn met een gemiddelde leeftijd van 70 jaar. De reden van revalidatie kan verschillen, maar één ding hebben ze gemeen bij het gebruik van Hipper, en dat is dat ze revalideren door te bewegen. De leeftijd speelt de grootste rol in mijn zoektocht naar een passende applicatie voor ‘de revalidant’ en hier heb ik onderzoek naar gedaan.  
+## :older_woman: Wie is ‘de revalidant’?
+In de briefing kreeg ik te horen dat onze doelgroep revaliderende mensen zijn met een gemiddelde leeftijd van 70 jaar. De reden van revalidatie kan verschillen, maar één ding hebben ze gemeen bij het gebruik van Hipper, en dat is dat ze revalideren door te bewegen. De leeftijd speelt de grootste rol in mijn zoektocht naar een passende applicatie voor ‘de revalidant’ en hier heb ik onderzoek naar gedaan.   
+  
+Oudere mensen zijn digitale immigranten, dat houdt in dat ze zijn opgegroeid in een wereld waarin de computertechniek nog geen dagelijks gebruik was. Ook was het maken van onherstelbare fouten vroeger (vaker) mogelijk en konden deze grote gevolgen hebben. Tegenwoordig is dat wel anders, maar het ouderen zijn wel banger fouten te maken.  
+Daarbij is leesbaarheid een belangrijk aandachtspunt en is het van belang om teksten anders te formuleren als dat je dat zou doen voor een breder publiek om een voorbeeld te geven; ouderen kunnen moeite hebben met vakjargon als hashtags en cookies.  
+  
+Met deze doelgroep kan ik ook rekening houden in de vormgeving, de interactie kan langzamer en minder precies zijn, om hier rekening mee te houden maak ik bijvoorbeeld grotere knoppen.   
+  
+Tot slot is het belangrijk om onze doelgroep een handje te helpen. Zo kunnen we nadenken over de volgende stap en deze als call-to-actions gebruiken en vindt deze doelgroep het fijn als je persoonlijk contact kan opnemen als het niet helemaal lukt.  
 
-Oudere mensen zijn digitale immigranten, dat houdt in dat ze zijn opgegroeid in een wereld waarin de computertechniek nog geen dagelijks gebruik was. Ook was het maken van onherstelbare fouten vroeger (vaker) mogelijk en konden deze grote gevolgen hebben. Tegenwoordig is dat wel anders, maar het ouderen zijn wel banger fouten te maken.
-Daarbij is leesbaarheid een belangrijk aandachtspunt en is het van belang om teksten anders te formuleren als dat je dat zou doen voor een breder publiek om een voorbeeld te geven; ouderen kunnen moeite hebben met vakjargon als hashtags en cookies.
 
-Met deze doelgroep kan ik ook rekening houden in de vormgeving, de interactie kan langzamer en minder precies zijn, om hier rekening mee te houden maak ik bijvoorbeeld grotere knoppen. 
-
-Tot slot is het belangrijk om onze doelgroep een handje te helpen. Zo kunnen we nadenken over de volgende stap en deze als call-to-actions gebruiken en vindt deze doelgroep het fijn als je persoonlijk contact kan opnemen als het niet helemaal lukt.
-
-
-Motiveren tot bewegen
+## :runner: Motiveren tot bewegen
 Toen ik moest gaan nadenken over het motiveren van gebruikers kwam ik al snel terecht bij de persuasion principles. Dit zijn technieken om de gebruiker te verleiden om iets te gaan doen. In mijn onderzoek heb ik meerdere technieken onderzocht, maar in de praktijk heb ik uiteindelijk twee principes gebruikt.
 
 Als eerste is dat Authority. Ik heb dit principe gebruikt door oefeningen in de app te gebruiken waar de therapeuten ook mee werken. Margriet is één van mijn begeleiders in dit project en is ook een ergo-therapeut, zij heeft me geholpen met welke activiteiten deze revalidanten vaak doen. Doordat deze activiteiten van een therapeut komen respecteren de gebruikers deze autoriteit. Dit vergroot de kans dat de gebruikers sneller geneigd zijn om deze activiteiten ook te gaan uitvoeren.
 
 Het tweede principe is commitment & consistency. In de applicatie kan je, samen met je therapeut, activiteiten plannen. Hierdoor geeft de gebruiker zijn ‘woord’ deze activiteiten te zullen uitvoeren. Omdat we graag trouw aan onszelf zijn, zullen we graag ons ‘woord’ willen houden. Zo zal de gebruiker sneller geneigd zijn om zijn geplande activiteiten netjes te blijven doen.
 
-Job stories
-Ik heb een aantal job stories gemaakt om me meer in te leven in de gebruiker. Wat wil hij nou echt en in welke context? Uiteindelijk zijn deze job stories de richting waar mijn project heen gegaan is.
+## :raising_hand: Job stories
+Ik heb een aantal job stories gemaakt om me meer in te leven in de gebruiker. Wat wil hij nou echt en in welke context? Uiteindelijk zijn deze job stories de richting waar mijn project heen gegaan is.  
 
-Inzicht in de data
-Wanneer ik terug kom van een activiteit bijvoorbeeld een stuk wandelen
-Dan wil ik zien of ik mijn dagelijkse beweeg doel gehaald heb
-Zodat ik weet of ik genoeg heb gedaan om vooruitgang te maken in mijn revalidatie proces.
+#### Inzicht in de data
+**Wanneer ik** terug kom van een activiteit bijvoorbeeld een stuk wandelen  
+**Dan wil ik** zien of ik mijn dagelijkse beweeg doel gehaald heb  
+**Zodat ik** weet of ik genoeg heb gedaan om vooruitgang te maken in mijn revalidatie proces.  
 
-Plannen van activiteiten
-Wanneer ik bij de therapeut ben
-Dan wil ik een planning maken met welke activiteiten ik de komende week ga doen
-Zodat ik niet vergeet mijn activiteiten te doen en een stok achter de deur heb. 
+#### Plannen van activiteiten
+**Wanneer ik** bij de therapeut ben  
+**Dan wil ik** een planning maken met welke activiteiten ik de komende week ga doen  
+**Zodat ik** niet vergeet mijn activiteiten te doen en een stok achter de deur heb.   
 
  
-Concept
-Het idee: 
-Ik ga een progressive web app maken die op sommige devices ook te installeren is. Zo kan de gebruiker simpel de applicatie openen zonder de url te openen in een browser. De applicatie is een dashboard met een dag- en weekdoel. Door het bewegen met het PAM apparaatje zal het percentage van het dagelijks doel oplopen. Zo weet de gebruiker wanneer hij genoeg heeft bewogen om progressie te maken in zijn revalidatieproces. Het kan ook zijn dat de gebruiker op een dag bijvoorbeeld wel 200% van zijn dagelijks doel behaald, de kans is dan groot dat hij de dag erop niet zijn doel haalt. Hiervoor is er ook een wekelijks doel. Zo kan het zijn dat je niet altijd je dagelijkse doel haalt maar wel je week doel.
+## :thought_balloon: Concept
+Ik ga een progressive web app maken die op sommige devices ook te installeren is. Zo kan de gebruiker simpel de applicatie openen zonder de url te openen in een browser. De applicatie is een dashboard met een dag- en weekdoel. Door het bewegen met het PAM apparaatje zal het percentage van het dagelijks doel oplopen. Zo weet de gebruiker wanneer hij genoeg heeft bewogen om progressie te maken in zijn revalidatieproces. Het kan ook zijn dat de gebruiker op een dag bijvoorbeeld wel 200% van zijn dagelijks doel behaald, de kans is dan groot dat hij de dag erop niet zijn doel haalt. Hiervoor is er ook een wekelijks doel. Zo kan het zijn dat je niet altijd je dagelijkse doel haalt maar wel je week doel.  
+  
+In de applicatie kan je ook een activiteit starten. Er is (op dit moment) keuze uit een zevental activiteiten om uit te voeren. Als je bijvoorbeeld gaat wandelen, selecteer je deze oefening en opent er een timer. Deze start je wanneer je begint met je activiteit en kan je stoppen en opslaan als je weer terugkomt. De activiteit zal in de lijst komen te staan van al je activiteiten van de dag en zal het aantal punten weergeven dat je ervoor hebt gekregen.  
+  
+Bij de therapeut kan je wekelijks een planning maken van activiteiten die je gaat doen. Samen met de therapeut selecteer je een aantal oefeningen per dag die vervolgens in je planning komen te staan.  
+  
+Tot slot kan je een overzicht zien van al je dagelijkse doelen en een overzicht van al je activiteiten. Zo kan je bij de therapeut laten zien hoeveel score je per dag gehaald heb en of er progressie in je revalidatieproces zit. De therapeut kan ook zien uit welke activiteiten je dagelijkse score bestaat en zo meer inzicht krijgen in je revalidatieproces. De therapeut kan je dagelijkse/wekelijkse doel ook handmatig bijstellen naar een hoger of lager doel op basis van je scores.  
+  
+Deze applicatie is dus niet ter vervanging van je therapeut maar een ondersteuning tijdens je revalidatie. Je kan deze app zelf gebruiken om een planning te maken en activiteiten uit te voeren maar het beste resultaat zal behaald worden in samenwerking met een therapeut.  
 
-In de applicatie kan je ook een activiteit starten. Er is (op dit moment) keuze uit een zevental activiteiten om uit te voeren. Als je bijvoorbeeld gaat wandelen, selecteer je deze oefening en opent er een timer. Deze start je wanneer je begint met je activiteit en kan je stoppen en opslaan als je weer terugkomt. De activiteit zal in de lijst komen te staan van al je activiteiten van de dag en zal het aantal punten weergeven dat je ervoor hebt gekregen.
-
-Bij de therapeut kan je wekelijks een planning maken van activiteiten die je gaat doen. Samen met de therapeut selecteer je een aantal oefeningen per dag die vervolgens in je planning komen te staan.
-
-Tot slot kan je een overzicht zien van al je dagelijkse doelen en een overzicht van al je activiteiten. Zo kan je bij de therapeut laten zien hoeveel score je per dag gehaald heb en of er progressie in je revalidatieproces zit. De therapeut kan ook zien uit welke activiteiten je dagelijkse score bestaat en zo meer inzicht krijgen in je revalidatieproces. De therapeut kan je dagelijkse/wekelijkse doel ook handmatig bijstellen naar een hoger of lager doel op basis van je scores.
-
-Deze applicatie is dus niet ter vervanging van je therapeut maar een ondersteuning tijdens je revalidatie. Je kan deze app zelf gebruiken om een planning te maken en activiteiten uit te voeren maar het beste resultaat zal behaald worden in samenwerking met een therapeut.
-
-
-
-In het kort:
+### In het kort:
 Hipper 2.0 is een applicatie die te installeren is op de meeste devices. In deze applicatie kan je activiteiten tracken en plannen om zo je doelen te halen. Deze activiteiten en doelen kan je vervolgens ook terugzien in een overzicht. Handig als je met je therapeut een nieuw doel wil instellen of activiteiten gaat plannen voor de komende week.
 
 
  
-Inloggen & registreren
+### Inloggen & registreren
 Om de gegevens van de gebruiker niet openbaar beschikbaar te maken, moet de gebruiker inloggen. Indien hij nog geen account heeft kan hij registreren. 
 
-Dag- en weekdoelen
+### Dag- en weekdoelen
 Door te bewegen met het PAM apparaatje gaat je score van je dag- en weekdoel omhoog. Je kan hiervoor activiteiten doen die je zijn aangeraden door je therapeut. Het 100% doel is momenteel een gemiddelde van alle dagelijkse scores + 1. Van plan een lange activiteit te doen? Wees niet bang, je kan een hogere score dan 100% halen.
 
-Activiteit starten
+### Activiteit starten
 Ga je een activiteit doen? Start een activiteit in de vernieuwde Hipper app. Hierdoor ga je bewust op pad en registreer je uit welke activiteiten je beweging heeft bestaan. Dit is handig als je weer bij je therapeut bent, zo kan je aantonen wat je die week (bewust) gedaan hebt aan activiteiten. Daarbij zie je de behaalde score van je activiteit. 
 
-Activiteiten plannen
+### Activiteiten plannen
 Samen met je therapeut kan je een planning maken over welke activiteiten je op welke dag gaat doen. Hierdoor heb je een stok achter de deur om te gaan bewegen en vergeet je niet wat je vandaag zou gaan doen.
 
-Doel instellen
+### Doel instellen
 Is je dag- en weekdoel niet haalbaar? Of haal je het doel te makkelijk? Pas samen met je therapeut een realistisch doel in die je helpt met je revalidatieproces. 
 
-Contact opnemen
+### Contact opnemen
 Heb je een probleem met de applicatie, je account of je PAM apparaatje? Dan kan je nu ook makkelijk contact opnemen met het Hipper team. 
 
-Installeren & Offline
+### Installeren & Offline
 Op sommige devices kan je de app ook installeren. Makkelijk, want dan hoef je niet elke keer je browser te openen en het dashboard te zoeken. Daarbij komt ook dat je het dashboard offline kan gebruiken. Stel je voor dat je naar de therapeut gaat voor je wekelijkse bezoek, hoe makkelijk is het dan om even je tablet mee te nemen om je progressie te laten zien. Dit kan ook zonder internet, alleen de nieuwste data is dan nog niet verwerkt in het dashboard.
 
 
-
-
-
-
-
- 
-Uitleg code	
-Progressive web app
+## :floppy_disk: Uitleg code	
+### Progressive web app
 Dit is een progressive web app met een geïnstalleerde service worker en een manifest. Op deze manier kan de app geïnstalleerd worden op sommige devices en ook offline geopend worden. De service-worker staat zo ingesteld dat indien mogelijk altijd de pagina via internet wordt geopend, en deze pagina dan in de cache opslaat. Als er dan geen internetverbinding is wordt de laatst opgeslagen pagina uit de cache geopend.
 
-Node applicatie
+### Node applicatie
 De applicatie is geschreven met een Node.js backend. Met Node zorg ik ervoor dat alle data op de juiste plekken komt, dit kan zijn in de HTML pagina of juist in de database. Ook compress ik alle pagina’s voor een snellere laadtijd. 
 
-EJS Templating
+### EJS Templating
 Om de html pagina’s te renderen gebruik ik EJS templating. Hiermee kan ik eenvoudig dynamische data rendere in mijn HTML.
 
-MongoDB database
+### MongoDB database
 Als database heb ik gekozen om de nosql database MongoDB te gebruiken. Mijn keuze hiervoor is vooral berust op het feit dat ik hier de meeste ervaring mee heb en altijd fijn mee heb kunnen werken. In de database registreer ik de nieuwe gebruikers en hun voltooide activiteiten zowel als geplande activiteiten. Om mijn MongoDB skills toch een extra boost te geven heb ik ervoor gekozen om me te verdiepen in Mongoose om zo minder dubbele code te hoeven schrijven en meer beveiliging aan de gebruikers toe te voegen. Bijvoorbeeld door hun wachtwoorden te beveiligen met b-crypt. 
 
-Sessions
+### Sessions
 De ingelogde gebruiker sla ik op via een session cookie. Zo weet de applicatie dat iemand is ingelogd en hoeft hij niet bij elke pagina refresh opnieuw in te loggen.
 
-dotEnv variable
-Voor het gebruik van de database en de session cookie gebruik ik een aantal dotenv variabelen. Een voorbeeld van mijn .env file is hieronder te zien.
+### dotEnv variable
+Voor het gebruik van de database en de session cookie gebruik ik een aantal dotenv variabelen. Een voorbeeld van mijn .env file is hieronder te zien.  
+```BASH
 DB_HOST=’host url’
 DB_PORT=’port van database’
 DB_NAME=’database naam’
 SESSION_SECRET=’uniek wachtwoord als session secret’
-
+```
  
-Actor diagram
-In de actor diagram hieronder is te zien welke routes gebruik maken van welke actoren. Dit geeft een indruk hoe mijn code is opgebouwd. 
+### Actor diagram
+In de actor diagram hieronder is te zien welke routes gebruik maken van welke actoren. Dit geeft een indruk hoe mijn code is opgebouwd.  
+![ActorDiagram](https://user-images.githubusercontent.com/55492381/122047144-13978e80-cde0-11eb-898b-2d1793e2f6b4.jpg)  
 
-Interaction diagram
-Hieronder is een interaction diagram te zien. Hieruit is de interactie tussen features, pagina’s en de database op te maken.
+### Interaction diagram
+Hieronder is een interaction diagram te zien. Hieruit is de interactie tussen features, pagina’s en de database op te maken.  
+![interaction-diagram](https://user-images.githubusercontent.com/55492381/122047160-172b1580-cde0-11eb-86d0-6353dbc7cc95.jpg)  
 
-Dataflow diagram
-In de dataflow zie je hoe de data is opgebouwd en wanneer deze in de database gezet wordt of juist gelezen wordt.
-
+### Dataflow diagram
+In de dataflow zie je hoe de data is opgebouwd en wanneer deze in de database gezet wordt of juist gelezen wordt.  
+![dataflow](https://user-images.githubusercontent.com/55492381/122047150-14c8bb80-cde0-11eb-9406-d2fdc52d0d89.jpg)  
 
 
