@@ -181,7 +181,7 @@ SESSION_SECRET=’uniek wachtwoord als session secret’
 In de actor diagram hieronder is te zien welke routes gebruik maken van welke actoren. Dit geeft een indruk hoe mijn code is opgebouwd. 
 <details>
 <summary>Actor diagram</summary>
- 
+ [ActorDiagram vergroot](https://user-images.githubusercontent.com/55492381/122047144-13978e80-cde0-11eb-898b-2d1793e2f6b4.jpg)  
 ![ActorDiagram](https://user-images.githubusercontent.com/55492381/122047144-13978e80-cde0-11eb-898b-2d1793e2f6b4.jpg)  
 </details>
 
