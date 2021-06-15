@@ -1,7 +1,5 @@
 ### [:email: Design rationale](https://github.com/NathanNeelis/meesterproef-2021/wiki/Design-Rationale)  
 [:briefcase: debriefing](https://github.com/NathanNeelis/meesterproef-2021/wiki/Debriefing)  
-[:exclamation: probleem definitie]()  
-  
 
 ***
 
