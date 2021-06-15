@@ -189,4 +189,45 @@ Hieronder is een interaction diagram te zien. Hieruit is de interactie tussen fe
 In de dataflow zie je hoe de data is opgebouwd en wanneer deze in de database gezet wordt of juist gelezen wordt.  
 ![dataflow](https://user-images.githubusercontent.com/55492381/122047150-14c8bb80-cde0-11eb-9406-d2fdc52d0d89.jpg)  
 
+## :mortar_board: Conclusie
+De hipper 2.0 applicatie is een oplossing voor de vraagstukken van het Lectoraat Digital Life. De applicatie geeft op een alternatieve manier de data weer en motiveert de revalidant om te gaan bewegen. De applicatie is alleen nog niet helemaal afgerond, en met wat puntjes op de i zou het snel al een eerste testfase in kunnen gaan om te zien of de applicatie aan de eisen voldoet.
+
+## :hourglass: De volgende stap
+De volgende stap is om nog wat kleine dingen aan te passen en dan zo snel mogelijk testfase in te gaan met echte gebruikers. Hierdoor onderzoek je of de applicatie net zo goed werkt als ik had bedacht. Maar voor de testfase zal het volgende nog afgerond moeten worden:
+
+### Dag- en weekdoel
+* [ ] Buiten het percentage, ook de PAM score inzichtelijk maken door bijvoorbeeld op de visualisatie te klikken.
+* [ ] In het weekdoel nog het totale aantal licht, medium en zware activiteit minuten berekenen.
+* [ ] Het weekdoel wordt momenteel gelinkt aan de afgelopen zeven dagen. Dit moet worden het aantal dagen tot bijvoorbeeld afgelopen maandag? Zodat de data echt voor de huidige week is, en niet de afgelopen zeven dagen.
+* [ ] Leuke animatie als het doel bijvoorbeeld 120% behaald is?
+
+### Activiteit starten
+* [ ] alle activiteiten hebben nu nog het wandel icoon. Hier moeten nog verschillende iconen voor komen.
+
+### Activiteiten gedaan vandaag
+* [ ] (KEUZE) Misschien is het beter om de 5-10 meest recente activiteiten te tonen in plaats van die van de huidige dag.
+* [ ] Zero state vormgeven. Nu alleen een zin dat er geen activiteiten zijn gedaan vandaag.
+* [ ] De berekening updaten over de behaalde PAM score. Momenteel laat hij het aantal actieve minuten zien. Maar dit moet nog worden omgerekend naar een PAM score / percentage? En er is in mijn berekening nog geen rekening met letters in de datastring zoals ‘a, c etc..’. 
+
+### Starten van een activiteit
+* [ ] Start/stop knop groter maken.
+
+### Feedback activiteit na het opslaan
+* [ ] Duration is nog in seconden. Deze nog transformeren naar: uren : minuten : seconden?
+* [ ] Testen welke informatie op deze pagina belangrijk is
+
+### Activiteit detail pagina
+* [ ] Duration is nog in seconden. Deze nog transformeren naar: uren : minuten : seconden?
+* [ ] Testen welke informatie op deze pagina belangrijk is
+
+### Profiel pagina:
+* [ ] Dagdoel instellen is nog niet geconnect met database.
+* [ ] Contact formulier nog een verzendscript koppelen. Er wordt nu niks verstuurd.
+* [ ] Kleine update op vormgeving -> Informatie architecture, wat is belangrijk? Wat eerst etc..
+
+### Activiteiten overzichtspagina:
+* [ ] Deze moet nog in zijn geheel gemaakt worden.
+
+### Doelen overzichtspagina
+* [ ] Deze moet nog in zijn geheel gemaakt worden.
 
