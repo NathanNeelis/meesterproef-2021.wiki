@@ -1,6 +1,4 @@
 # Feedback
-Hieronder noteer ik de gekregen feedback op mijn concept en prototype.  
-Onder [iteraties]() ga ik dieper in op wat ik met deze feedback gedaan heb.  
 
 ## Week 1
 In deze week presenteerde ik mijn onderzoek en concept aan Michel en Margriet.  
