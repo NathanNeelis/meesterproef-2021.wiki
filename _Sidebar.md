@@ -23,4 +23,5 @@
 
 ### Overige materialen
 [:paperclip: slides week 1](https://docs.google.com/presentation/d/1Tp7IdWZYXcghnUMXyPnO_gRcOFTw7nDezBOZOnReCCY/edit?usp=sharing)  
-[:book: eindpresentatie](https://nathanneelis.nl/minorWeb/)
+[:book: eindpresentatie](https://nathanneelis.nl/minorWeb/)  
+[:gift: overdracht Hipper](https://github.com/NathanNeelis/meesterproef-2021/raw/master/NathanNeelis_Hipper_overdracht.pdf)
