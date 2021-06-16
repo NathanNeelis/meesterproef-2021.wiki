@@ -209,7 +209,10 @@ Ik heb ook een sectie gemaakt waarin de activiteiten komen te staan die de reval
 
 ### Activiteiten pagina
 Op de activiteiten pagina staan verschillende oefening op gradaties van licht, medium en zwaar. Elke gradatie in een horizontale scrollbare sectie waar je activiteiten kan uitkiezen om te starten.
-
+   
+<img width="600" alt="Ipad_hipper_home" src="https://user-images.githubusercontent.com/55492381/122191910-70a04c80-ce93-11eb-9c95-71fe40a41eae.png">
+   
+      
 ### Feedback Michel 
 Margriet kon deze feedback sessie helaas niet aanwezig zijn. Ik heb haar een opname van het feedback gesprek gestuurd zodat ze op de hoogte is van de progressie.  
   
@@ -255,9 +258,10 @@ Als je een activiteit stopt en opslaat dan krijg je een overwinningspagina te zi
 Je kan je voltooide activiteit later nogmaals bekijken. Je krijgt dan een activiteit detail pagina te zien waar de informatie op staat weergegeven van de voltooide activiteit.
 
 ### Activiteiten plannen
-Ik heb even een eerste snelle opzet gemaakt voor het plannen van activiteiten met de therapeut. Het is nog niet gekoppeld aan een database, maar ik kan het nu wel even testen met Margriet en Michel.
-
-
+Ik heb even een eerste snelle opzet gemaakt voor het plannen van activiteiten met de therapeut. Het is nog niet gekoppeld aan een database, maar ik kan het nu wel even testen met Margriet en Michel.  
+  
+<img width="600" alt="login-and-acitivity" src="https://user-images.githubusercontent.com/55492381/122192334-dab8f180-ce93-11eb-8a1a-706f2ff4d609.png">  
+  
 ### Feedback Margriet en Michel 
 Allereerst waren zowel Michel als Margriet enorm tevreden over het tot nu toe behaalde resultaat. Het begint echt al ergens op te lijken.  
   
@@ -311,7 +315,10 @@ Om mijn prototype echt een beetje af te krijgen heb ik de Hipper folder vertaald
 Ook de profiel pagina was nog zo goed als leeg, hier heb ik twee call to actions in gezet naar de overzichtspagina’s die nog gemaakt worden. Ook kan je nu je dagelijkse doel updaten samen met je therapeut. Dit is alleen nog even een mock-up en staat nog niet in verbinding met de database.
 
 ### Contact formulier
-Ik heb ook een contact formulier toegevoegd op de profiel pagina. Uit mijn onderzoek bleek namelijk dat mijn doelgroep graag persoonlijk contact wil opnemen als ze vast lopen of een vraag hebben. Dit contact formulier moet uiteindelijk nog wel gekoppeld worden met een email script.
+Ik heb ook een contact formulier toegevoegd op de profiel pagina. Uit mijn onderzoek bleek namelijk dat mijn doelgroep graag persoonlijk contact wil opnemen als ze vast lopen of een vraag hebben. Dit contact formulier moet uiteindelijk nog wel gekoppeld worden met een email script.  
+  
+<img width="600" alt="Ipad_hipper_planning" src="https://user-images.githubusercontent.com/55492381/122191916-71d17980-ce93-11eb-8af4-624812688fc0.png"> 
+  
 
 ### Test resultaten met Michel, Margriet, Ronald en Maud.
 Helaas heb ik niet een echte usertest kunnen afnemen omdat we alles online moesten doen. Ik heb mijn applicatie gepresenteerd en toch zeker wel waardevolle feedback ontvangen.  
