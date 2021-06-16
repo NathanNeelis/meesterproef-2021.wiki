@@ -345,8 +345,10 @@ De applicatie is bijna klaar, maar er zijn nog aan aantal puntjes die afgerond m
    
 Uit de test is wel gebleken dat mijn applicatie veel goede functionaliteiten heeft en dat het echt een verbetering gaat worden op het huidige dashboard.  
   
-De vervolg stap voor dit prototype is het in de testfase krijgen. Laat maar een aantal revalidanten en therapeuten hier gebruik van maken. Ik ben zelf heel benieuwd waar ze tegen aan lopen en wat ze echt een verbetering vinden.  
-
+De vervolg stap voor dit prototype is het in de testfase krijgen. Laat maar een aantal revalidanten en therapeuten hier gebruik van maken. Ik ben zelf heel benieuwd waar ze tegen aan lopen en wat ze echt een verbetering vinden.   
+  
+![all-screens](https://user-images.githubusercontent.com/55492381/122193207-9a0da800-ce94-11eb-8afb-794f513770a2.png)
+  
 ## De laatste week en de week van de oplevering
 Deze week staat in het thema van documenteren. Deze week ga ik een design rationale, product biografie, readme en overdracht schrijven. Daarbij maak ik ook nog een presentatie om mijn applicatie straks te presenteren aan Margriet en Michel en later ook aan de gehele minor.  
   
