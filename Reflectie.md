@@ -189,7 +189,7 @@ Om mijn code inzichtelijk te maken voor andere heb ik een Actor diagram en Inter
 ### Conlusie
 Tijdens mijn meesterproef heb ik toch veel van de technieken toegepast die ik tijdens WAFS geleerd heb.
 
-### CSS
+## CSS to the Resque
 In de meesterproef heb ik gebruik gemaakt van meerdere technieken waar ik tijdens dit vak mee in aanraking mee ben gekomen.
 Zo gebruik ik `width: min(xrem, xvw)` om bepaalde elementen repsonsive te maken zonder media queries. Ook maak ik tegenwoordig gulzig gebruik van custom properties.  
   
